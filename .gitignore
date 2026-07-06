@@ -1,0 +1,53 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# uv
+.uv/
+
+# Source video library
+originals/
+
+# Video / large media
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+
+# Data dirs (keep .gitkeep, ignore everything else)
+data/inbox/*
+data/work/*
+data/out/*
+!data/inbox/.gitkeep
+!data/work/.gitkeep
+!data/out/.gitkeep
+
+# macOS
+.DS_Store
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp

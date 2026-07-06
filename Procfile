@@ -1,0 +1,2 @@
+web: uvicorn clipforge.api.main:app --host 0.0.0.0 --port $PORT
+worker: celery -A clipforge.tasks.celery_app worker --loglevel=info --concurrency=2
